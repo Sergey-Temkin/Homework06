@@ -1,0 +1,115 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+*.pyo
+*.pyd
+*.pdb
+*.sqlite3
+db.sqlite3
+
+# ==============================
+# Packaging
+# ==============================
+build/
+dist/
+*.manifest
+*.spec
+*.wheel
+
+# ==============================
+# Logs & Debug
+# ==============================
+*.log
+logs/
+*.out
+*.err
+*.pid
+
+# ==============================
+# IDE & Editors
+# ==============================
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# ==============================
+# OS / System Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Docker / Kubernetes
+# ==============================
+# Ignore local Docker & K8s artifacts
+*.tar
+*.bak
+*.tmp
+*~ 
+
+# Docker Compose override files
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Kubernetes output
+.kube/
+*.crt
+*.key
+
+# Helm
+*.tgz
+charts/
+values-*.yaml
+
+# ==============================
+# Node.js (if using React frontend)
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==============================
+# Coverage / Testing
+# ==============================
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+pytest_cache/
+.tox/
+.mypy_cache/
+.pytest_cache/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example   # keep template
+*.secret
+*.token
+*.credentials
